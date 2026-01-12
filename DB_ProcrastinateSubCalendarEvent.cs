@@ -25,7 +25,7 @@ namespace DBTilerElement
             this._Enabled = isEnabled;
             this._Complete = isCompleted;
             this._ProfileOfNow = new NowProfile();
-            this._ProfileOfProcrastination = new Procrastination(new DateTimeOffset(), new TimeSpan());
+            this._ProfileOfProcrastination = new Procrastination(new DateTimeOffset(), new TimeSpan(), user);
             _isProcrastinateEvent = true;
             this._calendarEvent = calendarEvent;
         }
