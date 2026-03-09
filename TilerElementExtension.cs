@@ -75,7 +75,7 @@ namespace DBTilerElement
             retValue.PauseStart = (long)(SubCalendarEventEntry.Start - JSStartTime).TotalMilliseconds;
             retValue.PauseEnd = (long)(SubCalendarEventEntry.End - JSStartTime).TotalMilliseconds;
             retValue.IsLocked = SubCalendarEventEntry.isLocked;
-            retValue.UserLocked = SubCalendarEventEntry.userLocked;
+            retValue.UserLocked = SubCalendarEventEntry.UserLocked_DB;
             retValue.isThirdParty = SubCalendarEventEntry.isThirdParty;
             retValue.isReadOnly = SubCalendarEventEntry.isReadOnly;
             retValue.isTardy = SubCalendarEventEntry.isTardy;
@@ -245,7 +245,7 @@ namespace DBTilerElement
                 }
             }
             retValue.IsLocked = CalendarEventEntry.isLocked;
-            retValue.UserLocked = CalendarEventEntry.userLocked;
+            retValue.UserLocked = CalendarEventEntry.UserLocked_DB;
             return retValue;
         }
 
