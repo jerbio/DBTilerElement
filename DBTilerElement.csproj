@@ -126,6 +126,7 @@
     <Compile Include="DB_UserActivity.cs" />
     <Compile Include="GoogleThirdPartyControl.cs" />
     <Compile Include="Location.cs" />
+    <Compile Include="MicrosoftThirdPartyControl.cs" />
     <Compile Include="OutlookThirdPartyControl.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="ThirdPartyCalendarControl.cs" />
