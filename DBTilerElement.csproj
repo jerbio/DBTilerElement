@@ -129,6 +129,7 @@
     <Compile Include="OutlookThirdPartyControl.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="ThirdPartyCalendarControl.cs" />
+    <Compile Include="IUpdateSubEventData.cs" />
     <Compile Include="TilerElementExtension.cs" />
     <Compile Include="DB_TilerUser.cs" />
   </ItemGroup>
