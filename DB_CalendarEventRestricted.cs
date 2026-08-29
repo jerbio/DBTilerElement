@@ -39,7 +39,7 @@ namespace DBTilerElement
             this.updateEndTime(CalendarEventData.End);
             if (this._EventRepetition != null && !this._EventRepetition.EnableRepeat)
             {
-                foreach (SubCalendarEventRestricted eachSubCalendarEvent in CalendarEventData.AllSubEvents)
+                foreach (SubCalendarEvent eachSubCalendarEvent in CalendarEventData.AllSubEvents)
                 {
                     this._SubEvents.Add(eachSubCalendarEvent.Id, eachSubCalendarEvent);
                     eachSubCalendarEvent.ParentCalendarEvent = this;
