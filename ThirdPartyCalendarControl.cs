@@ -69,6 +69,18 @@ namespace DBTilerElement
             throw new NotImplementedException();
         }
 
+        /// <summary>
+        /// Creates a new event on the third-party calendar for a new tiler tile and returns
+        /// the created event's third-party ID (the value the caller later passes as
+        /// ThirdPartyEventID for update/delete). Google implements this via Calendar
+        /// Events.Insert (P5-4); providers that do not support create keep the safe
+        /// default (Microsoft is P5-8).
+        /// </summary>
+        public virtual Task<string> CreateSubEvent(IUpdateSubEventData createEventData)
+        {
+            throw new NotImplementedException();
+        }
+
         public virtual Task DeleteSubEvents(IEnumerable<string> eventIds)
         {
             throw new NotImplementedException();
